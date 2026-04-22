@@ -121,7 +121,7 @@ public class SmartStudyPlanner {
 
         System.out.println("\n SMART STUDY RECOMMENDATIONS\n");
 
-        // 1. SORT by priority (Dynamic Priority)
+        // Sort by priority
         tasks.sort((a, b) -> Integer.compare(b.calculatePriority(), a.calculatePriority()));
 
         int index = 1;
